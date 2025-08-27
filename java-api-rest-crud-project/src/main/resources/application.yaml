@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/cloud_customer?useSSL=false
+    username: root
+    password: Vini12082004$
+
+#JPA Settings
+spring.jpa.hibernate.ddl-auto: create
